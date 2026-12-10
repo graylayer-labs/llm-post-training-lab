@@ -121,8 +121,7 @@ The full reasoning, with the alternatives for each choice, is in
 
 ## Status
 
-Work is tracked in [epic #5](https://github.com/graylayer-labs/llm-post-training-lab/issues/5)
-and on the [project board](https://github.com/orgs/graylayer-labs/projects/3).
+Work is tracked in the open epic on the [project board](https://github.com/orgs/graylayer-labs/projects/3).
 
 | Part | Issue | State |
 |---|---|---|

@@ -40,11 +40,11 @@ their results and reports to the owner. Routine work goes to agents.
 
 - **The board is the memory.** Work is planned on the
   [GitHub project board](https://github.com/orgs/graylayer-labs/projects/3)
-  (graylayer-labs project 3). Epic #5 holds the order of work. Start from the
-  board and the open issues, not from memory of an earlier conversation.
+  (graylayer-labs project 3). The open epic on the board holds the order. Start
+  there and from the open issues, not from memory of an earlier conversation.
 - **One issue, one branch, one PR.** Branch names follow
-  `<type>/<short-description>`. Every PR closes an issue. If there is no issue
-  for the work, create one from `.github/ISSUE_TEMPLATE/task.md`.
+  `<type>/<issue>-<slug>`. Every PR closes an issue. If there is no issue for
+  the work, create one from `.github/ISSUE_TEMPLATE/task.md`.
 - **Epics hold the current milestone's tasks** as native sub-issues. Work
   that crosses milestones (process, tooling, audits) is a standalone issue on
   the board with no parent epic.
@@ -64,6 +64,7 @@ uv run ruff check . && uv run ruff format --check . && uv run ty check && uv run
 
 ## Rules
 
+- **Explain why before showing the owner code.**
 - **Do not edit `NOTES.md`.** It is the owner's own writing.
 - **`outputs/` and `data/` are gitignored.** Never commit run outputs or data.
   A result quoted in the docs names the run directory it came from.
@@ -118,7 +119,7 @@ CI proves the code runs. It does not prove a result is valid.
 | A stage's results, bugs and memory | `docs/<stage>-results.md` |
 | What was done on an issue | its closing handoff comment |
 | Raw notes for the guide, per closed issue | `docs/guide/notes/<issue>.md`, deleted once in a chapter |
-| How the project was built, step by step | `docs/guide/`, kept current with `/guide` |
+| How the project was built, step by step | `docs/guide/`, kept current by `guide-writer` via `/guide` after each stage's results land |
 | A short, result-led post | `docs/blog/`, drafted with `/blog`, never published by an agent |
 
 ## Keeping the owner informed
