@@ -122,6 +122,7 @@ The full reasoning, with the alternatives for each choice, is in
 ## Status
 
 Work is tracked in the open epic on the [project board](https://github.com/orgs/graylayer-labs/projects/3).
+The parts of the first epic, [#5](https://github.com/graylayer-labs/llm-post-training-lab/issues/5), now closed:
 
 | Part | Issue | State |
 |---|---|---|

@@ -119,7 +119,7 @@ CI proves the code runs. It does not prove a result is valid.
 | A stage's results, bugs and memory | `docs/<stage>-results.md` |
 | What was done on an issue | its closing handoff comment |
 | Raw notes for the guide, per closed issue | `docs/guide/notes/<issue>.md`, deleted once in a chapter |
-| How the project was built, step by step | `docs/guide/`, kept current by `guide-writer` via `/guide` after each stage's results land |
+| How the project was built, step by step | `docs/guide/`, kept current by `guide-writer` via `/guide` after a stage's results land or several issues close |
 | A short, result-led post | `docs/blog/`, drafted with `/blog`, never published by an agent |
 
 ## Keeping the owner informed
